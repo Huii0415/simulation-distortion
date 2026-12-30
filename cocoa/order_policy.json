@@ -1,0 +1,37 @@
+{
+  "decisions": 256,
+  "presentations": 512,
+  "correct_label_B_choices": 431,
+  "correct_label_decisions_changed": 189,
+  "averaged_correct": {
+    "correct_label": 157,
+    "no_label": 138
+  },
+  "single_expected_correct": {
+    "correct_label": 141.5,
+    "no_label": 134.5
+  },
+  "bootstrap_draws": 10000,
+  "seed": 94933,
+  "average_gain_pp": {
+    "estimate": 7.421875,
+    "ci95": [
+      4.365079365079365,
+      10.62992125984252
+    ]
+  },
+  "single_gain_pp": {
+    "estimate": 2.734375,
+    "ci95": [
+      0.746268656716418,
+      5.038759689922481
+    ]
+  },
+  "gap_pp": {
+    "estimate": 4.6875,
+    "ci95": [
+      1.2096774193548387,
+      8.2
+    ]
+  }
+}

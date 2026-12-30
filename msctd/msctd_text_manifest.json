@@ -1,0 +1,17 @@
+{
+  "commit": "1fb4a19d7a3bb99031f68b3bbf63922d4c47e938",
+  "sha256": {
+    "english_test.txt": "6cfe2df41eef6349911c2515debf3ce89dca95f276594104fc881ff350348fc7",
+    "chinese_test.txt": "46634ac125fac4606846dd19caa041d070f72cf907b30a133e393a7864ed47dc",
+    "image_index_test.txt": "8b81a09e438bdbaa0605a34128540d379d87d28da4e7db2f70b28cb709204298",
+    "sentiment_test.txt": "6c4488aa3f104708f70d931942c8b2f008878ec6897a66c74ca98755d16a5604"
+  },
+  "items": 5067,
+  "dialogues": 509,
+  "order": "official test file order",
+  "sentiment_labels": {
+    "0": "neutral",
+    "1": "negative",
+    "2": "positive"
+  }
+}

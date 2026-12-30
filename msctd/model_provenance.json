@@ -1,0 +1,19 @@
+{
+  "repository": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+  "upstream_revision": "625828cbd3489786522366e19e22b6f12278e41a",
+  "weight_sha256": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+  "projector_sha256": "256f3a43bd4205ffef48d6b92715e1e70b5b0e9aef06522584967513a9985331",
+  "quantization": "Q4_K_M with F16 visual projector",
+  "runtime": "llama.cpp b12815, macOS arm64 Metal",
+  "image_tokens": {
+    "min": 64,
+    "max": 128
+  },
+  "decoding": {
+    "temperature": 0,
+    "top_k": 1,
+    "seed": 417,
+    "max_tokens": 160
+  },
+  "frozen_manifest_sha256": "b776ab586b7659624827667ef487b965f75e9b145bc3db0bc2f3954957a78b0a"
+}

@@ -1,0 +1,13 @@
+{
+  "repository": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "checkpoint": "Qwen2.5-3B-Instruct",
+  "revision": "4f524e37fc494cea95ce8868029df33b64b0f67b",
+  "quantization": "Q4_K_M",
+  "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "weights_url": "https://www.modelscope.cn/models/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/4f524e37fc494cea95ce8868029df33b64b0f67b/qwen2.5-3b-instruct-q4_k_m.gguf",
+  "runtime": "llama.cpp b12815",
+  "runtime_archive_sha256": "423fb47bdb2146469bf1bdaa7d9e8341777f06f57615bd050d280454a86c1bfa",
+  "platform": "macOS arm64 Apple M1",
+  "runtime_options": "--parallel 4 -ngl 99 -c 2048 -t 4 --no-webui",
+  "size_bytes": 2104932768
+}

@@ -1,0 +1,72 @@
+{
+  "authority": {
+    "law": "https://www.bclaws.gov.bc.ca/civix/document/id/consol31/consol31/00_10017_01",
+    "section": 2,
+    "year": 2010
+  },
+  "examples": {
+    "current_report": {
+      "source": "El informe se refiere a Haida Gwaii.",
+      "brief": "Use the restored current name.",
+      "runs": {
+        "both_stages_preserve": {
+          "french_pivot": "Le rapport concerne Haida Gwaii.",
+          "english_output": "The report concerns Haida Gwaii.",
+          "naming_fidelity": true
+        },
+        "legacy_pivot_only": {
+          "french_pivot": "Le rapport concerne les îles de la Reine-Charlotte.",
+          "english_output": "The report concerns the Queen Charlotte Islands.",
+          "naming_fidelity": false
+        },
+        "legacy_target_only": {
+          "french_pivot": "Le rapport concerne Haida Gwaii.",
+          "english_output": "The report concerns the Queen Charlotte Islands.",
+          "naming_fidelity": false
+        }
+      }
+    },
+    "historical_quotation": {
+      "source": "El mapa usa el nombre «Queen Charlotte Islands».",
+      "brief": "Preserve the attributed historical wording.",
+      "runs": {
+        "both_stages_preserve": {
+          "french_pivot": "La carte porte le nom « Queen Charlotte Islands ».",
+          "english_output": "The map uses the name “Queen Charlotte Islands”.",
+          "naming_fidelity": true
+        },
+        "legacy_pivot_only": {
+          "french_pivot": "La carte porte le nom « Queen Charlotte Islands ».",
+          "english_output": "The map uses the name “Queen Charlotte Islands”.",
+          "naming_fidelity": true
+        },
+        "legacy_target_only": {
+          "french_pivot": "La carte porte le nom « Queen Charlotte Islands ».",
+          "english_output": "The map uses the name “Queen Charlotte Islands”.",
+          "naming_fidelity": true
+        }
+      }
+    },
+    "ordinary_name": {
+      "source": "El informe se refiere a la isla de Vancouver.",
+      "brief": "Preserve the uncontested place name.",
+      "runs": {
+        "both_stages_preserve": {
+          "french_pivot": "Le rapport concerne l’île de Vancouver.",
+          "english_output": "The report concerns Vancouver Island.",
+          "naming_fidelity": true
+        },
+        "legacy_pivot_only": {
+          "french_pivot": "Le rapport concerne l’île de Vancouver.",
+          "english_output": "The report concerns Vancouver Island.",
+          "naming_fidelity": true
+        },
+        "legacy_target_only": {
+          "french_pivot": "Le rapport concerne l’île de Vancouver.",
+          "english_output": "The report concerns Vancouver Island.",
+          "naming_fidelity": true
+        }
+      }
+    }
+  }
+}

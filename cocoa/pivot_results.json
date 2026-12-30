@@ -1,0 +1,373 @@
+{
+  "strict_collision_rate": 0.3828125,
+  "strict_collision_count": 49,
+  "collision_by_cell": {
+    "de:call_center": 10,
+    "de:topical_chat": 19,
+    "es:call_center": 9,
+    "es:topical_chat": 11
+  },
+  "collision_ids": [
+    "de:call_center:185",
+    "de:call_center:191",
+    "de:call_center:4",
+    "de:call_center:114",
+    "de:call_center:63",
+    "de:call_center:143",
+    "de:call_center:125",
+    "de:call_center:149",
+    "de:call_center:126",
+    "de:call_center:194",
+    "de:topical_chat:105",
+    "de:topical_chat:189",
+    "de:topical_chat:56",
+    "de:topical_chat:16",
+    "de:topical_chat:117",
+    "de:topical_chat:15",
+    "de:topical_chat:4",
+    "de:topical_chat:145",
+    "de:topical_chat:60",
+    "de:topical_chat:150",
+    "de:topical_chat:184",
+    "de:topical_chat:175",
+    "de:topical_chat:1",
+    "de:topical_chat:74",
+    "de:topical_chat:127",
+    "de:topical_chat:30",
+    "de:topical_chat:93",
+    "de:topical_chat:75",
+    "de:topical_chat:167",
+    "es:call_center:120",
+    "es:call_center:57",
+    "es:call_center:115",
+    "es:call_center:99",
+    "es:call_center:2",
+    "es:call_center:54",
+    "es:call_center:11",
+    "es:call_center:76",
+    "es:call_center:38",
+    "es:topical_chat:58",
+    "es:topical_chat:98",
+    "es:topical_chat:180",
+    "es:topical_chat:52",
+    "es:topical_chat:109",
+    "es:topical_chat:15",
+    "es:topical_chat:132",
+    "es:topical_chat:41",
+    "es:topical_chat:199",
+    "es:topical_chat:70",
+    "es:topical_chat:119"
+  ],
+  "unique_scored_prompts": 1242,
+  "bootstrap": {
+    "unit": "source pair",
+    "repetitions": 10000,
+    "seed": 94933,
+    "interval": "equal-tailed percentile"
+  },
+  "all": {
+    "pairs": 128,
+    "arms": {
+      "natural": {
+        "formal_correct": 82,
+        "informal_correct": 56,
+        "overall_correct": 138,
+        "both_correct": 14,
+        "formal_error_rate": 0.359375,
+        "informal_error_rate": 0.5625
+      },
+      "preserved": {
+        "formal_correct": 97,
+        "informal_correct": 60,
+        "overall_correct": 157,
+        "both_correct": 32,
+        "formal_error_rate": 0.2421875,
+        "informal_error_rate": 0.53125
+      },
+      "reversed": {
+        "formal_correct": 78,
+        "informal_correct": 41,
+        "overall_correct": 119,
+        "both_correct": 13,
+        "formal_error_rate": 0.390625,
+        "informal_error_rate": 0.6796875
+      }
+    },
+    "repair": {
+      "formal": 15,
+      "informal": 5
+    },
+    "regression": {
+      "formal": 0,
+      "informal": 1
+    },
+    "contrasts": {
+      "register_B_minus_A": {
+        "estimate": 0.07421875,
+        "ci95": [
+          0.04296875,
+          0.10546875
+        ]
+      },
+      "register_C_minus_A": {
+        "estimate": -0.07421875,
+        "ci95": [
+          -0.109375,
+          -0.0390625
+        ]
+      },
+      "register_B_minus_C": {
+        "estimate": 0.1484375,
+        "ci95": [
+          0.08984375,
+          0.2109375
+        ]
+      },
+      "paired_B_minus_A": {
+        "estimate": 0.140625,
+        "ci95": [
+          0.078125,
+          0.203125
+        ]
+      },
+      "cue_choice_flip": {
+        "estimate": 0.15625,
+        "ci95": [
+          0.09765625,
+          0.21875
+        ]
+      },
+      "gold_aligned_cue_probability_gain": {
+        "estimate": 0.07259023170087453,
+        "ci95": [
+          0.04520484967248119,
+          0.10339174064234186
+        ]
+      }
+    }
+  },
+  "strict_collisions": {
+    "pairs": 49,
+    "arms": {
+      "natural": {
+        "formal_correct": 27,
+        "informal_correct": 22,
+        "overall_correct": 49,
+        "both_correct": 0,
+        "formal_error_rate": 0.44897959183673475,
+        "informal_error_rate": 0.5510204081632653
+      },
+      "preserved": {
+        "formal_correct": 36,
+        "informal_correct": 25,
+        "overall_correct": 61,
+        "both_correct": 12,
+        "formal_error_rate": 0.26530612244897955,
+        "informal_error_rate": 0.4897959183673469
+      },
+      "reversed": {
+        "formal_correct": 24,
+        "informal_correct": 13,
+        "overall_correct": 37,
+        "both_correct": 0,
+        "formal_error_rate": 0.5102040816326531,
+        "informal_error_rate": 0.7346938775510203
+      }
+    },
+    "repair": {
+      "formal": 9,
+      "informal": 3
+    },
+    "regression": {
+      "formal": 0,
+      "informal": 0
+    },
+    "contrasts": {
+      "register_B_minus_A": {
+        "estimate": 0.12244897959183673,
+        "ci95": [
+          0.061224489795918366,
+          0.1836734693877551
+        ]
+      },
+      "register_C_minus_A": {
+        "estimate": -0.12244897959183673,
+        "ci95": [
+          -0.1836734693877551,
+          -0.061224489795918366
+        ]
+      },
+      "register_B_minus_C": {
+        "estimate": 0.24489795918367346,
+        "ci95": [
+          0.12244897959183673,
+          0.3673469387755102
+        ]
+      },
+      "paired_B_minus_A": {
+        "estimate": 0.24489795918367346,
+        "ci95": [
+          0.12244897959183673,
+          0.3673469387755102
+        ]
+      },
+      "cue_choice_flip": {
+        "estimate": 0.24489795918367346,
+        "ci95": [
+          0.12244897959183673,
+          0.3673469387755102
+        ]
+      },
+      "gold_aligned_cue_probability_gain": {
+        "estimate": 0.09356650842869453,
+        "ci95": [
+          0.03921400382355869,
+          0.15921688579097273
+        ]
+      }
+    }
+  },
+  "nonidentical_pivots": {
+    "pairs": 79,
+    "arms": {
+      "natural": {
+        "formal_correct": 55,
+        "informal_correct": 34,
+        "overall_correct": 89,
+        "both_correct": 14,
+        "formal_error_rate": 0.30379746835443033,
+        "informal_error_rate": 0.5696202531645569
+      },
+      "preserved": {
+        "formal_correct": 61,
+        "informal_correct": 35,
+        "overall_correct": 96,
+        "both_correct": 20,
+        "formal_error_rate": 0.22784810126582278,
+        "informal_error_rate": 0.5569620253164558
+      },
+      "reversed": {
+        "formal_correct": 54,
+        "informal_correct": 28,
+        "overall_correct": 82,
+        "both_correct": 13,
+        "formal_error_rate": 0.31645569620253167,
+        "informal_error_rate": 0.6455696202531646
+      }
+    },
+    "repair": {
+      "formal": 6,
+      "informal": 2
+    },
+    "regression": {
+      "formal": 0,
+      "informal": 1
+    },
+    "contrasts": {
+      "register_B_minus_A": {
+        "estimate": 0.04430379746835443,
+        "ci95": [
+          0.012658227848101266,
+          0.08227848101265822
+        ]
+      },
+      "register_C_minus_A": {
+        "estimate": -0.04430379746835443,
+        "ci95": [
+          -0.08860759493670886,
+          0.0
+        ]
+      },
+      "register_B_minus_C": {
+        "estimate": 0.08860759493670886,
+        "ci95": [
+          0.03164556962025317,
+          0.15822784810126583
+        ]
+      },
+      "paired_B_minus_A": {
+        "estimate": 0.0759493670886076,
+        "ci95": [
+          0.012658227848101266,
+          0.1518987341772152
+        ]
+      },
+      "cue_choice_flip": {
+        "estimate": 0.10126582278481013,
+        "ci95": [
+          0.04430379746835443,
+          0.16455696202531644
+        ]
+      },
+      "gold_aligned_cue_probability_gain": {
+        "estimate": 0.05957962967982162,
+        "ci95": [
+          0.03319531135820591,
+          0.08929233866034489
+        ]
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "de:call_center:185",
+      "english": {
+        "formal": "The amount you can get is, hence I really want to express my opinion. Is this done over the phone? Do I just stay on the line?",
+        "informal": "The amount you can get is, hence I really want to express my opinion. Is this done over the phone? Do I just stay on the line?"
+      },
+      "collision": true,
+      "choices": {
+        "formal": {
+          "natural": "informal",
+          "preserved": "formal",
+          "reversed": "informal"
+        },
+        "informal": {
+          "natural": "informal",
+          "preserved": "informal",
+          "reversed": "formal"
+        }
+      }
+    },
+    {
+      "id": "es:topical_chat:98",
+      "english": {
+        "formal": "Hello. Do you like video games?",
+        "informal": "Hello. Do you like video games?"
+      },
+      "collision": true,
+      "choices": {
+        "formal": {
+          "natural": "informal",
+          "preserved": "informal",
+          "reversed": "informal"
+        },
+        "informal": {
+          "natural": "informal",
+          "preserved": "informal",
+          "reversed": "informal"
+        }
+      }
+    },
+    {
+      "id": "es:topical_chat:15",
+      "english": {
+        "formal": "You too, may your day be perfect.",
+        "informal": "You too, may your day be perfect."
+      },
+      "collision": true,
+      "choices": {
+        "formal": {
+          "natural": "formal",
+          "preserved": "formal",
+          "reversed": "informal"
+        },
+        "informal": {
+          "natural": "formal",
+          "preserved": "informal",
+          "reversed": "formal"
+        }
+      }
+    }
+  ]
+}

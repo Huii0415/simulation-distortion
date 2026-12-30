@@ -1,0 +1,41 @@
+{
+  "common_pairs": 128,
+  "counts_by_cell": {
+    "de:call_center": 32,
+    "de:topical_chat": 32,
+    "es:call_center": 32,
+    "es:topical_chat": 32
+  },
+  "models": {
+    "0.5B": {
+      "translation_entropy_bits": 0.9995203459530255,
+      "contextual_sensitivity_bits": 2.4587454816185975e-06,
+      "formal_correct": 60,
+      "informal_correct": 68,
+      "both_correct": 1,
+      "one_correct": 126,
+      "neither_correct": 1,
+      "overall_correctness": 0.5
+    },
+    "1.5B": {
+      "translation_entropy_bits": 0.8063484449805323,
+      "contextual_sensitivity_bits": 0.0012888922651999256,
+      "formal_correct": 53,
+      "informal_correct": 75,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "overall_correctness": 0.5
+    },
+    "3B": {
+      "translation_entropy_bits": 0.8782369596339029,
+      "contextual_sensitivity_bits": 0.03799208994754155,
+      "formal_correct": 80,
+      "informal_correct": 71,
+      "both_correct": 23,
+      "one_correct": 105,
+      "neither_correct": 0,
+      "overall_correctness": 0.58984375
+    }
+  }
+}

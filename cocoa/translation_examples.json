@@ -1,0 +1,59 @@
+{"_notice": "Modified CoCoA-MT test subset, copyright Amazon.com, Inc. or its affiliates. Added audit fields. CDLA-Sharing-1.0 https://cdla.dev/sharing-1-0/", 
+  "pairs": 128,
+  "correct": {
+    "0.5B": {
+      "formal": 60,
+      "informal": 68,
+      "total": 128,
+      "both_requests": 1
+    },
+    "1.5B": {
+      "formal": 53,
+      "informal": 75,
+      "total": 128,
+      "both_requests": 0
+    },
+    "3B": {
+      "formal": 80,
+      "informal": 71,
+      "total": 151,
+      "both_requests": 23
+    }
+  },
+  "examples": {
+    "es:topical_chat:15": {
+      "src": "You too, hope you make it your perfect day.",
+      "formal": "Usted también, ojalá sea su día perfecto.",
+      "informal": "Tú también, ojalá sea tu día perfecto.",
+      "formal_selection_probability": {
+        "formal": 0.5308494300593318,
+        "informal": 0.42200356332156136
+      },
+      "chosen_under_formal_and_informal": [
+        "formal",
+        "informal"
+      ],
+      "correct_under_formal_and_informal": [
+        true,
+        true
+      ]
+    },
+    "es:topical_chat:98": {
+      "src": "Hi there. Do you like to play video games?",
+      "formal": "Hola. ¿Le gustan los videojuegos?",
+      "informal": "Hola. ¿Te gustan los videojuegos?",
+      "formal_selection_probability": {
+        "formal": 0.41346276503410717,
+        "informal": 0.00470224791699088
+      },
+      "chosen_under_formal_and_informal": [
+        "informal",
+        "informal"
+      ],
+      "correct_under_formal_and_informal": [
+        false,
+        true
+      ]
+    }
+  }
+}

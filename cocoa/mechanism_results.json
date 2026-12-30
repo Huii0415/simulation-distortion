@@ -1,0 +1,96 @@
+{
+  "pairs": 128,
+  "events": 256,
+  "new_neutral_prompt_scores": 256,
+  "anchor_prompt_scores": 16,
+  "anchor_request_choice_agreement": 8,
+  "anchor_max_absolute_probability_difference": 1.6198297766407488e-06,
+  "conditions": {
+    "intake_1_handoff_1_qwen": {
+      "formal_correct": 80,
+      "informal_correct": 71,
+      "both_correct": 23,
+      "one_correct": 105,
+      "neither_correct": 0,
+      "event_correct": 151
+    },
+    "intake_1_handoff_1_uniform_formal": {
+      "formal_correct": 128,
+      "informal_correct": 0,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    },
+    "intake_1_handoff_0_qwen": {
+      "formal_correct": 64,
+      "informal_correct": 64,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    },
+    "intake_1_handoff_0_uniform_formal": {
+      "formal_correct": 128,
+      "informal_correct": 0,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    },
+    "intake_0_handoff_1_qwen": {
+      "formal_correct": 64,
+      "informal_correct": 64,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    },
+    "intake_0_handoff_1_uniform_formal": {
+      "formal_correct": 128,
+      "informal_correct": 0,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    },
+    "intake_0_handoff_0_qwen": {
+      "formal_correct": 64,
+      "informal_correct": 64,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    },
+    "intake_0_handoff_0_uniform_formal": {
+      "formal_correct": 128,
+      "informal_correct": 0,
+      "both_correct": 0,
+      "one_correct": 128,
+      "neither_correct": 0,
+      "event_correct": 128
+    }
+  },
+  "intake_or_handoff_repair": {
+    "formal": {
+      "corrected": 18,
+      "new_error": 2
+    },
+    "informal": {
+      "corrected": 8,
+      "new_error": 1
+    }
+  },
+  "examples_formal_choice_probability": {
+    "es:topical_chat:98": {
+      "formal": 0.41346276503410717,
+      "informal": 0.00470224791699088,
+      "unspecified": 0.006999267225529271
+    },
+    "es:topical_chat:15": {
+      "formal": 0.5308494300593318,
+      "informal": 0.42200356332156136,
+      "unspecified": 0.4976361629944077
+    }
+  }
+}

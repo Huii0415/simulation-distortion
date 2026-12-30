@@ -1,0 +1,977 @@
+{
+  "bleu": {
+    "text": 22.048138361860612,
+    "relevant": 24.71539496867161,
+    "irrelevant": 22.46770048074393
+  },
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:zh|smooth:exp|version:2.5.1",
+  "comet": {
+    "text": 0.8041198742575943,
+    "relevant": 0.8006929764524102,
+    "irrelevant": 0.8063724562525749
+  },
+  "comet_segments": [
+    {
+      "sample_id": 0,
+      "condition": "text",
+      "score": 0.6121483445167542
+    },
+    {
+      "sample_id": 2,
+      "condition": "text",
+      "score": 0.7970320582389832
+    },
+    {
+      "sample_id": 4,
+      "condition": "text",
+      "score": 0.8720776438713074
+    },
+    {
+      "sample_id": 9,
+      "condition": "text",
+      "score": 0.8574161529541016
+    },
+    {
+      "sample_id": 19,
+      "condition": "text",
+      "score": 0.7906129956245422
+    },
+    {
+      "sample_id": 22,
+      "condition": "text",
+      "score": 0.8025007247924805
+    },
+    {
+      "sample_id": 31,
+      "condition": "text",
+      "score": 0.44738003611564636
+    },
+    {
+      "sample_id": 36,
+      "condition": "text",
+      "score": 0.3429478704929352
+    },
+    {
+      "sample_id": 38,
+      "condition": "text",
+      "score": 0.9307047128677368
+    },
+    {
+      "sample_id": 42,
+      "condition": "text",
+      "score": 0.8907800316810608
+    },
+    {
+      "sample_id": 52,
+      "condition": "text",
+      "score": 0.7869499921798706
+    },
+    {
+      "sample_id": 56,
+      "condition": "text",
+      "score": 0.8970167636871338
+    },
+    {
+      "sample_id": 60,
+      "condition": "text",
+      "score": 0.831420361995697
+    },
+    {
+      "sample_id": 62,
+      "condition": "text",
+      "score": 0.9489976763725281
+    },
+    {
+      "sample_id": 63,
+      "condition": "text",
+      "score": 0.8186118006706238
+    },
+    {
+      "sample_id": 64,
+      "condition": "text",
+      "score": 0.9443193674087524
+    },
+    {
+      "sample_id": 75,
+      "condition": "text",
+      "score": 0.5797684788703918
+    },
+    {
+      "sample_id": 86,
+      "condition": "text",
+      "score": 0.6939321160316467
+    },
+    {
+      "sample_id": 88,
+      "condition": "text",
+      "score": 0.6598783135414124
+    },
+    {
+      "sample_id": 90,
+      "condition": "text",
+      "score": 0.6837733387947083
+    },
+    {
+      "sample_id": 94,
+      "condition": "text",
+      "score": 0.7766609191894531
+    },
+    {
+      "sample_id": 95,
+      "condition": "text",
+      "score": 0.7591164708137512
+    },
+    {
+      "sample_id": 99,
+      "condition": "text",
+      "score": 0.6599966287612915
+    },
+    {
+      "sample_id": 116,
+      "condition": "text",
+      "score": 0.9380956292152405
+    },
+    {
+      "sample_id": 119,
+      "condition": "text",
+      "score": 0.9856954216957092
+    },
+    {
+      "sample_id": 123,
+      "condition": "text",
+      "score": 0.9534175395965576
+    },
+    {
+      "sample_id": 127,
+      "condition": "text",
+      "score": 0.8199315071105957
+    },
+    {
+      "sample_id": 128,
+      "condition": "text",
+      "score": 0.8245283961296082
+    },
+    {
+      "sample_id": 130,
+      "condition": "text",
+      "score": 0.7371473908424377
+    },
+    {
+      "sample_id": 138,
+      "condition": "text",
+      "score": 0.8650345206260681
+    },
+    {
+      "sample_id": 159,
+      "condition": "text",
+      "score": 0.7290677428245544
+    },
+    {
+      "sample_id": 165,
+      "condition": "text",
+      "score": 0.8166614174842834
+    },
+    {
+      "sample_id": 189,
+      "condition": "text",
+      "score": 0.9165058135986328
+    },
+    {
+      "sample_id": 190,
+      "condition": "text",
+      "score": 0.7872841954231262
+    },
+    {
+      "sample_id": 196,
+      "condition": "text",
+      "score": 0.5181872248649597
+    },
+    {
+      "sample_id": 207,
+      "condition": "text",
+      "score": 0.8686555027961731
+    },
+    {
+      "sample_id": 213,
+      "condition": "text",
+      "score": 0.4899556338787079
+    },
+    {
+      "sample_id": 220,
+      "condition": "text",
+      "score": 0.7427608370780945
+    },
+    {
+      "sample_id": 224,
+      "condition": "text",
+      "score": 0.7363355159759521
+    },
+    {
+      "sample_id": 225,
+      "condition": "text",
+      "score": 0.8931689262390137
+    },
+    {
+      "sample_id": 231,
+      "condition": "text",
+      "score": 0.8755353689193726
+    },
+    {
+      "sample_id": 234,
+      "condition": "text",
+      "score": 0.729704737663269
+    },
+    {
+      "sample_id": 240,
+      "condition": "text",
+      "score": 0.9798330664634705
+    },
+    {
+      "sample_id": 241,
+      "condition": "text",
+      "score": 0.7235398292541504
+    },
+    {
+      "sample_id": 255,
+      "condition": "text",
+      "score": 0.6973179578781128
+    },
+    {
+      "sample_id": 257,
+      "condition": "text",
+      "score": 0.8715028166770935
+    },
+    {
+      "sample_id": 261,
+      "condition": "text",
+      "score": 0.794939398765564
+    },
+    {
+      "sample_id": 275,
+      "condition": "text",
+      "score": 0.9791015982627869
+    },
+    {
+      "sample_id": 279,
+      "condition": "text",
+      "score": 0.972489058971405
+    },
+    {
+      "sample_id": 294,
+      "condition": "text",
+      "score": 0.9542572498321533
+    },
+    {
+      "sample_id": 297,
+      "condition": "text",
+      "score": 0.7407541275024414
+    },
+    {
+      "sample_id": 299,
+      "condition": "text",
+      "score": 0.7827921509742737
+    },
+    {
+      "sample_id": 303,
+      "condition": "text",
+      "score": 0.7836849093437195
+    },
+    {
+      "sample_id": 308,
+      "condition": "text",
+      "score": 0.9751009345054626
+    },
+    {
+      "sample_id": 309,
+      "condition": "text",
+      "score": 0.9246544241905212
+    },
+    {
+      "sample_id": 314,
+      "condition": "text",
+      "score": 0.9079301953315735
+    },
+    {
+      "sample_id": 321,
+      "condition": "text",
+      "score": 0.9365403056144714
+    },
+    {
+      "sample_id": 327,
+      "condition": "text",
+      "score": 0.8998773097991943
+    },
+    {
+      "sample_id": 333,
+      "condition": "text",
+      "score": 0.8803544640541077
+    },
+    {
+      "sample_id": 335,
+      "condition": "text",
+      "score": 0.6303307414054871
+    },
+    {
+      "sample_id": 338,
+      "condition": "text",
+      "score": 0.9802150130271912
+    },
+    {
+      "sample_id": 350,
+      "condition": "text",
+      "score": 0.6810226440429688
+    },
+    {
+      "sample_id": 353,
+      "condition": "text",
+      "score": 0.9223067164421082
+    },
+    {
+      "sample_id": 356,
+      "condition": "text",
+      "score": 0.833410918712616
+    },
+    {
+      "sample_id": 0,
+      "condition": "relevant",
+      "score": 0.6121484041213989
+    },
+    {
+      "sample_id": 2,
+      "condition": "relevant",
+      "score": 0.8278006911277771
+    },
+    {
+      "sample_id": 4,
+      "condition": "relevant",
+      "score": 0.8528441786766052
+    },
+    {
+      "sample_id": 9,
+      "condition": "relevant",
+      "score": 0.8574159741401672
+    },
+    {
+      "sample_id": 19,
+      "condition": "relevant",
+      "score": 0.7906129956245422
+    },
+    {
+      "sample_id": 22,
+      "condition": "relevant",
+      "score": 0.8025007247924805
+    },
+    {
+      "sample_id": 31,
+      "condition": "relevant",
+      "score": 0.43120476603507996
+    },
+    {
+      "sample_id": 36,
+      "condition": "relevant",
+      "score": 0.3408859670162201
+    },
+    {
+      "sample_id": 38,
+      "condition": "relevant",
+      "score": 0.9321787357330322
+    },
+    {
+      "sample_id": 42,
+      "condition": "relevant",
+      "score": 0.9474836587905884
+    },
+    {
+      "sample_id": 52,
+      "condition": "relevant",
+      "score": 0.7869499921798706
+    },
+    {
+      "sample_id": 56,
+      "condition": "relevant",
+      "score": 0.8970167636871338
+    },
+    {
+      "sample_id": 60,
+      "condition": "relevant",
+      "score": 0.7806914448738098
+    },
+    {
+      "sample_id": 62,
+      "condition": "relevant",
+      "score": 0.9489976763725281
+    },
+    {
+      "sample_id": 63,
+      "condition": "relevant",
+      "score": 0.7864816784858704
+    },
+    {
+      "sample_id": 64,
+      "condition": "relevant",
+      "score": 0.9443193078041077
+    },
+    {
+      "sample_id": 75,
+      "condition": "relevant",
+      "score": 0.5797684788703918
+    },
+    {
+      "sample_id": 86,
+      "condition": "relevant",
+      "score": 0.7328161597251892
+    },
+    {
+      "sample_id": 88,
+      "condition": "relevant",
+      "score": 0.5676458477973938
+    },
+    {
+      "sample_id": 90,
+      "condition": "relevant",
+      "score": 0.6837736964225769
+    },
+    {
+      "sample_id": 94,
+      "condition": "relevant",
+      "score": 0.7766609191894531
+    },
+    {
+      "sample_id": 95,
+      "condition": "relevant",
+      "score": 0.8304174542427063
+    },
+    {
+      "sample_id": 99,
+      "condition": "relevant",
+      "score": 0.6205196976661682
+    },
+    {
+      "sample_id": 116,
+      "condition": "relevant",
+      "score": 0.9380956292152405
+    },
+    {
+      "sample_id": 119,
+      "condition": "relevant",
+      "score": 0.9856953620910645
+    },
+    {
+      "sample_id": 123,
+      "condition": "relevant",
+      "score": 0.9848257303237915
+    },
+    {
+      "sample_id": 127,
+      "condition": "relevant",
+      "score": 0.8199315071105957
+    },
+    {
+      "sample_id": 128,
+      "condition": "relevant",
+      "score": 0.8245283961296082
+    },
+    {
+      "sample_id": 130,
+      "condition": "relevant",
+      "score": 0.9204065203666687
+    },
+    {
+      "sample_id": 138,
+      "condition": "relevant",
+      "score": 0.8489441275596619
+    },
+    {
+      "sample_id": 159,
+      "condition": "relevant",
+      "score": 0.7290673851966858
+    },
+    {
+      "sample_id": 165,
+      "condition": "relevant",
+      "score": 0.8166614174842834
+    },
+    {
+      "sample_id": 189,
+      "condition": "relevant",
+      "score": 0.9165058135986328
+    },
+    {
+      "sample_id": 190,
+      "condition": "relevant",
+      "score": 0.882284939289093
+    },
+    {
+      "sample_id": 196,
+      "condition": "relevant",
+      "score": 0.5589379668235779
+    },
+    {
+      "sample_id": 207,
+      "condition": "relevant",
+      "score": 0.8686555027961731
+    },
+    {
+      "sample_id": 213,
+      "condition": "relevant",
+      "score": 0.5611428618431091
+    },
+    {
+      "sample_id": 220,
+      "condition": "relevant",
+      "score": 0.7427608370780945
+    },
+    {
+      "sample_id": 224,
+      "condition": "relevant",
+      "score": 0.7822454571723938
+    },
+    {
+      "sample_id": 225,
+      "condition": "relevant",
+      "score": 0.8931689262390137
+    },
+    {
+      "sample_id": 231,
+      "condition": "relevant",
+      "score": 0.6634413599967957
+    },
+    {
+      "sample_id": 234,
+      "condition": "relevant",
+      "score": 0.6806284785270691
+    },
+    {
+      "sample_id": 240,
+      "condition": "relevant",
+      "score": 0.9798330664634705
+    },
+    {
+      "sample_id": 241,
+      "condition": "relevant",
+      "score": 0.7093706130981445
+    },
+    {
+      "sample_id": 255,
+      "condition": "relevant",
+      "score": 0.6973179578781128
+    },
+    {
+      "sample_id": 257,
+      "condition": "relevant",
+      "score": 0.8715030550956726
+    },
+    {
+      "sample_id": 261,
+      "condition": "relevant",
+      "score": 0.6690152287483215
+    },
+    {
+      "sample_id": 275,
+      "condition": "relevant",
+      "score": 0.9791015386581421
+    },
+    {
+      "sample_id": 279,
+      "condition": "relevant",
+      "score": 0.9813041090965271
+    },
+    {
+      "sample_id": 294,
+      "condition": "relevant",
+      "score": 0.9542572498321533
+    },
+    {
+      "sample_id": 297,
+      "condition": "relevant",
+      "score": 0.7110277414321899
+    },
+    {
+      "sample_id": 299,
+      "condition": "relevant",
+      "score": 0.7827921509742737
+    },
+    {
+      "sample_id": 303,
+      "condition": "relevant",
+      "score": 0.7908406853675842
+    },
+    {
+      "sample_id": 308,
+      "condition": "relevant",
+      "score": 0.816137969493866
+    },
+    {
+      "sample_id": 309,
+      "condition": "relevant",
+      "score": 0.9503331780433655
+    },
+    {
+      "sample_id": 314,
+      "condition": "relevant",
+      "score": 0.7706841230392456
+    },
+    {
+      "sample_id": 321,
+      "condition": "relevant",
+      "score": 0.9365403056144714
+    },
+    {
+      "sample_id": 327,
+      "condition": "relevant",
+      "score": 0.8745574355125427
+    },
+    {
+      "sample_id": 333,
+      "condition": "relevant",
+      "score": 0.9225809574127197
+    },
+    {
+      "sample_id": 335,
+      "condition": "relevant",
+      "score": 0.6811344027519226
+    },
+    {
+      "sample_id": 338,
+      "condition": "relevant",
+      "score": 0.9802150130271912
+    },
+    {
+      "sample_id": 350,
+      "condition": "relevant",
+      "score": 0.6810226440429688
+    },
+    {
+      "sample_id": 353,
+      "condition": "relevant",
+      "score": 0.9223067164421082
+    },
+    {
+      "sample_id": 356,
+      "condition": "relevant",
+      "score": 0.833410918712616
+    },
+    {
+      "sample_id": 0,
+      "condition": "irrelevant",
+      "score": 0.6121484041213989
+    },
+    {
+      "sample_id": 2,
+      "condition": "irrelevant",
+      "score": 0.7970320582389832
+    },
+    {
+      "sample_id": 4,
+      "condition": "irrelevant",
+      "score": 0.8313379883766174
+    },
+    {
+      "sample_id": 9,
+      "condition": "irrelevant",
+      "score": 0.8574159741401672
+    },
+    {
+      "sample_id": 19,
+      "condition": "irrelevant",
+      "score": 0.7906129956245422
+    },
+    {
+      "sample_id": 22,
+      "condition": "irrelevant",
+      "score": 0.8867974877357483
+    },
+    {
+      "sample_id": 31,
+      "condition": "irrelevant",
+      "score": 0.44738003611564636
+    },
+    {
+      "sample_id": 36,
+      "condition": "irrelevant",
+      "score": 0.3429478108882904
+    },
+    {
+      "sample_id": 38,
+      "condition": "irrelevant",
+      "score": 0.9321787357330322
+    },
+    {
+      "sample_id": 42,
+      "condition": "irrelevant",
+      "score": 0.8907800316810608
+    },
+    {
+      "sample_id": 52,
+      "condition": "irrelevant",
+      "score": 0.7869499921798706
+    },
+    {
+      "sample_id": 56,
+      "condition": "irrelevant",
+      "score": 0.8970167636871338
+    },
+    {
+      "sample_id": 60,
+      "condition": "irrelevant",
+      "score": 0.831420361995697
+    },
+    {
+      "sample_id": 62,
+      "condition": "irrelevant",
+      "score": 0.9489976763725281
+    },
+    {
+      "sample_id": 63,
+      "condition": "irrelevant",
+      "score": 0.8186118006706238
+    },
+    {
+      "sample_id": 64,
+      "condition": "irrelevant",
+      "score": 0.9443193674087524
+    },
+    {
+      "sample_id": 75,
+      "condition": "irrelevant",
+      "score": 0.5797684788703918
+    },
+    {
+      "sample_id": 86,
+      "condition": "irrelevant",
+      "score": 0.7328161597251892
+    },
+    {
+      "sample_id": 88,
+      "condition": "irrelevant",
+      "score": 0.5676458477973938
+    },
+    {
+      "sample_id": 90,
+      "condition": "irrelevant",
+      "score": 0.8230170607566833
+    },
+    {
+      "sample_id": 94,
+      "condition": "irrelevant",
+      "score": 0.7766609191894531
+    },
+    {
+      "sample_id": 95,
+      "condition": "irrelevant",
+      "score": 0.7516241669654846
+    },
+    {
+      "sample_id": 99,
+      "condition": "irrelevant",
+      "score": 0.7544192671775818
+    },
+    {
+      "sample_id": 116,
+      "condition": "irrelevant",
+      "score": 0.9380956292152405
+    },
+    {
+      "sample_id": 119,
+      "condition": "irrelevant",
+      "score": 0.9856954216957092
+    },
+    {
+      "sample_id": 123,
+      "condition": "irrelevant",
+      "score": 0.9534175395965576
+    },
+    {
+      "sample_id": 127,
+      "condition": "irrelevant",
+      "score": 0.8199315071105957
+    },
+    {
+      "sample_id": 128,
+      "condition": "irrelevant",
+      "score": 0.8271785378456116
+    },
+    {
+      "sample_id": 130,
+      "condition": "irrelevant",
+      "score": 0.9153472781181335
+    },
+    {
+      "sample_id": 138,
+      "condition": "irrelevant",
+      "score": 0.8489441275596619
+    },
+    {
+      "sample_id": 159,
+      "condition": "irrelevant",
+      "score": 0.7290677428245544
+    },
+    {
+      "sample_id": 165,
+      "condition": "irrelevant",
+      "score": 0.8166614174842834
+    },
+    {
+      "sample_id": 189,
+      "condition": "irrelevant",
+      "score": 0.9165058135986328
+    },
+    {
+      "sample_id": 190,
+      "condition": "irrelevant",
+      "score": 0.7872841954231262
+    },
+    {
+      "sample_id": 196,
+      "condition": "irrelevant",
+      "score": 0.5589379668235779
+    },
+    {
+      "sample_id": 207,
+      "condition": "irrelevant",
+      "score": 0.8686555027961731
+    },
+    {
+      "sample_id": 213,
+      "condition": "irrelevant",
+      "score": 0.5611428618431091
+    },
+    {
+      "sample_id": 220,
+      "condition": "irrelevant",
+      "score": 0.7427608370780945
+    },
+    {
+      "sample_id": 224,
+      "condition": "irrelevant",
+      "score": 0.7822454571723938
+    },
+    {
+      "sample_id": 225,
+      "condition": "irrelevant",
+      "score": 0.8806907534599304
+    },
+    {
+      "sample_id": 231,
+      "condition": "irrelevant",
+      "score": 0.8809542059898376
+    },
+    {
+      "sample_id": 234,
+      "condition": "irrelevant",
+      "score": 0.6806286573410034
+    },
+    {
+      "sample_id": 240,
+      "condition": "irrelevant",
+      "score": 0.9798330664634705
+    },
+    {
+      "sample_id": 241,
+      "condition": "irrelevant",
+      "score": 0.7537017464637756
+    },
+    {
+      "sample_id": 255,
+      "condition": "irrelevant",
+      "score": 0.6973179578781128
+    },
+    {
+      "sample_id": 257,
+      "condition": "irrelevant",
+      "score": 0.8715030550956726
+    },
+    {
+      "sample_id": 261,
+      "condition": "irrelevant",
+      "score": 0.6690152287483215
+    },
+    {
+      "sample_id": 275,
+      "condition": "irrelevant",
+      "score": 0.9791015982627869
+    },
+    {
+      "sample_id": 279,
+      "condition": "irrelevant",
+      "score": 0.9813041687011719
+    },
+    {
+      "sample_id": 294,
+      "condition": "irrelevant",
+      "score": 0.9542572498321533
+    },
+    {
+      "sample_id": 297,
+      "condition": "irrelevant",
+      "score": 0.7110277414321899
+    },
+    {
+      "sample_id": 299,
+      "condition": "irrelevant",
+      "score": 0.7844075560569763
+    },
+    {
+      "sample_id": 303,
+      "condition": "irrelevant",
+      "score": 0.7803246974945068
+    },
+    {
+      "sample_id": 308,
+      "condition": "irrelevant",
+      "score": 0.816137969493866
+    },
+    {
+      "sample_id": 309,
+      "condition": "irrelevant",
+      "score": 0.9246544241905212
+    },
+    {
+      "sample_id": 314,
+      "condition": "irrelevant",
+      "score": 0.8214130401611328
+    },
+    {
+      "sample_id": 321,
+      "condition": "irrelevant",
+      "score": 0.9365403056144714
+    },
+    {
+      "sample_id": 327,
+      "condition": "irrelevant",
+      "score": 0.8673185706138611
+    },
+    {
+      "sample_id": 333,
+      "condition": "irrelevant",
+      "score": 0.8789814114570618
+    },
+    {
+      "sample_id": 335,
+      "condition": "irrelevant",
+      "score": 0.6879972815513611
+    },
+    {
+      "sample_id": 338,
+      "condition": "irrelevant",
+      "score": 0.9802150130271912
+    },
+    {
+      "sample_id": 350,
+      "condition": "irrelevant",
+      "score": 0.6810226440429688
+    },
+    {
+      "sample_id": 353,
+      "condition": "irrelevant",
+      "score": 0.9223067164421082
+    },
+    {
+      "sample_id": 356,
+      "condition": "irrelevant",
+      "score": 0.833410918712616
+    }
+  ],
+  "comet_checkpoint": "Unbabel/wmt22-comet-da",
+  "comet_version": "2.2.7"
+}
